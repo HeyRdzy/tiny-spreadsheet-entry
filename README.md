@@ -1,4 +1,4 @@
-[![make.fun bounty][b]][c] [![rank][r]][c] [![reward][w]][c]
+[![bounty][b]][c] [![rank][r]][c] [![reward][w]][c]
 
 # Tiny Spreadsheet
 
